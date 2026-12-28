@@ -1,10 +1,5 @@
-title: Jekyll Serial Programmer
+title: Ramblings of some rando
 markdown: kramdown
-
-# for atom feed
-author:
-  name: Sharad Raj Singh Maurya
-  email: dev_sharad@outlook.com
 
 plugins:
   - jemoji
